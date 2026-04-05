@@ -36,9 +36,9 @@ export default function Slide04({ direction }) {
         {/* Heading */}
         <motion.h2 variants={fadeUp} style={{
           fontFamily: "'DM Serif Display', serif",
-          fontSize: 'clamp(42px, 6vw, 56px)',
+          fontSize: 'clamp(48px, 7vw, 64px)',
           lineHeight: 1.1,
-          marginBottom: '20px',
+          marginBottom: '24px',
           color: '#fff',
         }}>
           British Airways, 2018

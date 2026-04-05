@@ -39,17 +39,17 @@ export default function Slide07({ direction }) {
           <motion.div key={i} variants={fadeUp} style={{
             display: 'flex',
             alignItems: 'flex-start',
-            gap: '32px',
-            marginBottom: '48px',
+            gap: '40px',
+            marginBottom: '56px',
             fontSize: '16px',
           }}>
             {/* Number */}
             <p style={{
               fontFamily: "'DM Serif Display', serif",
-              fontSize: '72px',
+              fontSize: 'clamp(64px, 12vw, 96px)',
               color: '#e63946',
               lineHeight: 1,
-              minWidth: '80px',
+              minWidth: '110px',
               marginTop: '-8px',
             }}>
               {pattern.num}
@@ -58,16 +58,16 @@ export default function Slide07({ direction }) {
             {/* Content */}
             <div style={{ flex: 1, textAlign: 'left' }}>
               <p style={{
-                fontSize: '20px',
+                fontSize: 'clamp(18px, 2vw, 24px)',
                 fontWeight: 500,
                 color: '#fff',
-                marginBottom: '8px',
+                marginBottom: '10px',
                 lineHeight: 1.4,
               }}>
                 {pattern.title}
               </p>
               <p style={{
-                fontSize: '13px',
+                fontSize: 'clamp(12px, 1.4vw, 15px)',
                 color: '#888',
                 fontFamily: "'JetBrains Mono', monospace",
                 letterSpacing: '0.05em',

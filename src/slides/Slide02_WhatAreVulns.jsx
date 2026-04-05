@@ -25,9 +25,9 @@ export default function Slide02({ direction }) {
         {/* Heading */}
         <motion.h1 variants={fadeUp} style={{
           fontFamily: "'DM Serif Display', serif",
-          fontSize: 'clamp(48px, 8vw, 72px)',
+          fontSize: 'clamp(56px, 10vw, 84px)',
           lineHeight: 1.1,
-          marginBottom: '12px',
+          marginBottom: '16px',
           color: '#fff',
         }}>
           The doors we forget to lock.
@@ -36,7 +36,7 @@ export default function Slide02({ direction }) {
         {/* Subheading */}
         <motion.p variants={fadeUp} style={{
           fontFamily: "'JetBrains Mono', monospace",
-          fontSize: '11px',
+          fontSize: 'clamp(11px, 1.4vw, 14px)',
           color: '#666',
           letterSpacing: '0.1em',
           marginBottom: '60px',

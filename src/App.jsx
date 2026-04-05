@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback } from 'react'
 import { AnimatePresence } from 'framer-motion'
 import SlideNav from './components/SlideNav'
 import ProgressBar from './components/ProgressBar'
+import FullscreenToggle from './components/FullscreenToggle'
 
 // Import all slides
 import Slide01 from './slides/Slide01_Hook'
@@ -39,6 +40,24 @@ export default function App() {
       if (digit >= 1 && digit <= 9) {
         goTo(digit - 1)
       }
+
+      // Fullscreen toggle with F key
+      if (e.key === 'f' || e.key === 'F') {
+        const elem = document.documentElement
+        if (!document.fullscreenElement) {
+          if (elem.requestFullscreen) {
+            elem.requestFullscreen()
+          } else if (elem.webkitRequestFullscreen) {
+            elem.webkitRequestFullscreen()
+          }
+        } else {
+          if (document.exitFullscreen) {
+            document.exitFullscreen()
+          } else if (document.webkitExitFullscreen) {
+            document.webkitExitFullscreen()
+          }
+        }
+      }
     }
     window.addEventListener('keydown', handler)
     return () => window.removeEventListener('keydown', handler)
@@ -61,6 +80,8 @@ export default function App() {
         onNext={() => goTo(current + 1)}
         onDot={(i) => goTo(i)}
       />
+
+      <FullscreenToggle />
     </div>
   )
 }

@@ -57,9 +57,9 @@ export default function Slide03({ direction }) {
           {/* Heading */}
           <motion.h2 variants={fadeUp} style={{
             fontFamily: "'DM Serif Display', serif",
-            fontSize: 'clamp(42px, 6vw, 56px)',
+            fontSize: 'clamp(48px, 7vw, 64px)',
             lineHeight: 1.1,
-            marginBottom: '20px',
+            marginBottom: '24px',
             color: '#fff',
           }}>
             Equifax, 2017
@@ -90,10 +90,10 @@ export default function Slide03({ direction }) {
               <motion.div key={i} variants={fadeUp} style={{
                 display: 'flex',
                 gap: '12px',
-                marginBottom: '12px',
+                marginBottom: '14px',
               }}>
                 <span style={{ color: '#e63946', minWidth: '20px' }}>—</span>
-                <p style={{ fontSize: '14px', color: '#ccc', lineHeight: 1.6 }}>
+                <p style={{ fontSize: 'clamp(14px, 1.6vw, 18px)', color: '#ccc', lineHeight: 1.6 }}>
                   {point}
                 </p>
               </motion.div>
